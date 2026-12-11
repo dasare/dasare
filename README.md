@@ -16,6 +16,12 @@ I'm genuinely interested in cybersecurity and enjoy solving real-world challenge
 ![Azure](https://img.shields.io/badge/Azure-Cloud_Lab_Environment-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Auth0](https://img.shields.io/badge/Auth0-Identity_Provider-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![SAML 2.0](https://img.shields.io/badge/SAML_2.0-Enterprise_SSO-0052CC?style=for-the-badge)
+![OAuth 2.0 / OIDC](https://img.shields.io/badge/OAuth_2.0_%2F_OIDC-Federation-6B46C1?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-Service_Provider-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![midPoint](https://img.shields.io/badge/midPoint-IGA_Platform-1F4E79?style=for-the-badge)
+![OpenLDAP](https://img.shields.io/badge/OpenLDAP-Directory-2E75B6?style=for-the-badge)
 
 <br>
 
@@ -46,7 +52,7 @@ End-to-end threat hunt using Microsoft Defender for Endpoint and KQL to detect u
 </details>
 
 <details>
-  <summary>🛠️ <strong><a href="https://github.com/dasare/dasare/tree/main/STIGS">STIG Remediation Lab (DISA Hardening & Compliance)</strong> – In Progress  
+  <summary>🛠️ <strong><a href="https://github.com/dasare/dasare/tree/main/STIGS">STIG Remediation Lab (DISA Hardening & Compliance)</a></strong> – In Progress  
   <br><img src="https://img.shields.io/badge/Status-In%20Progress-orange" /> <img src="https://img.shields.io/badge/Automation-PowerShell-blue" /> <img src="https://img.shields.io/badge/Tool-Tenable-blue" /> <img src="https://img.shields.io/badge/Platform-Azure-blue" /> <img src="https://img.shields.io/badge/Framework-DISA_STIG-red" /></summary>
 
 This lab will simulate real-world DISA STIG compliance scenarios. Using Tenable scans with DISA/STIG templates on Azure-hosted VMs, the project focuses on identifying failed controls and applying remediations via PowerShell. Remediation efforts will be tracked using an experience log. The lab may also explore manually triggered vulnerabilities based on Tenable plugin IDs, followed by scripted hardening techniques. Ideal for building hands-on compliance and system hardening experience.
@@ -54,10 +60,26 @@ This lab will simulate real-world DISA STIG compliance scenarios. Using Tenable 
 </details>
 
 <details>
-  <summary>🔐 <strong><a href="https://github.com/dasare/ActiveDirectoryProject">Active Directory Lab</strong> – In Progress  
-  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/Automation-PowerShell-blue" /></summary>
+  <summary>🔑 <strong><a href="https://github.com/dasare/iam-portfolio#saml-enterprise-sso">IAM Implementation Portfolio: SAML 2.0 Enterprise SSO (Auth0 + Salesforce)</a></strong> – Completed  
+  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/SP-Salesforce-00A1E0" /> <img src="https://img.shields.io/badge/Protocol-SAML_2.0-blue" /> <img src="https://img.shields.io/badge/Tool-SAML--tracer-blueviolet" /></summary>
 
-Will simulate an on-prem Active Directory and Azure hybrid setup, including group policies, user provisioning, SSO, and RBAC configurations.
+Full SP-initiated SAML 2.0 federation between Auth0 (IdP) and Salesforce Developer Edition (SP). Covers IdP Metadata XML & X.509 certificate exchange, HTTP POST ACS callback configuration, immutable `user_id` -> `<saml:NameID>` -> `Federation ID` mapping, and annotated `AuthnRequest` / `SAMLResponse` inspection in SAML-tracer. View full write-up, screenshots, and redacted XML artifact in the <a href="https://github.com/dasare/iam-portfolio">IAM Implementation Portfolio</a>.
+
+</details>
+
+<details>
+  <summary>🪪 <strong><a href="https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application">IAM Implementation Portfolio: OIDC, OAuth 2.0 & JWT Claims (CIAM)</a></strong> – Coming Soon  
+  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/Protocols-OIDC_%2F_OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/Tools-Grafana_%2F_GitHub_%2F_JWT-blueviolet" /></summary>
+
+Hands-on CIAM federation labs covering OIDC application login (Auth0 + Grafana), delegated OAuth 2.0 API access and scope enforcement (GitHub), custom JWT consent claims, MFA (`amr`), and federated identity chaining.
+
+</details>
+
+<details>
+  <summary>🏢 <strong><a href="https://github.com/dasare/iam-portfolio#hr-driven-identity-onboarding-joiner">IAM Implementation Portfolio: IGA Lifecycle, RBAC & Access Certification</a></strong> – Coming Soon  
+  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IGA-midPoint-1F4E79" /> <img src="https://img.shields.io/badge/Directory-OpenLDAP-2E75B6" /> <img src="https://img.shields.io/badge/Platform-Docker-2496ED" /></summary>
+
+End-to-end Identity Governance & Administration (IGA) implementation connecting SimplifyHR -> midPoint -> OpenLDAP for automated Joiner/Mover/Leaver provisioning, department-driven RBAC, access request workflows, access certification campaigns, and non-human identity (NHI) ownership.
 
 </details>
 
