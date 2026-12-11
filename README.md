@@ -68,10 +68,18 @@ Full SP-initiated SAML 2.0 federation between Auth0 (IdP) and Salesforce Develop
 </details>
 
 <details>
-  <summary>🪪 <strong><a href="https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application">IAM Implementation Portfolio: OIDC, OAuth 2.0 & JWT Claims (CIAM)</a></strong> – Coming Soon  
-  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/Protocols-OIDC_%2F_OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/Tools-Grafana_%2F_GitHub_%2F_JWT-blueviolet" /></summary>
+  <summary>🪪 <strong><a href="https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application">IAM Implementation Portfolio: OIDC Single Sign-On (Auth0 + Grafana Cloud)</a></strong> – Completed  
+  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/App-Grafana_Cloud-F46800" /> <img src="https://img.shields.io/badge/Protocol-OIDC_%2B_PKCE-blue" /> <img src="https://img.shields.io/badge/Token-JWT_(RS256)-blueviolet" /></summary>
 
-Hands-on CIAM federation labs covering OIDC application login (Auth0 + Grafana), delegated OAuth 2.0 API access and scope enforcement (GitHub), custom JWT consent claims, MFA (`amr`), and federated identity chaining.
+Configured Auth0 as an OpenID Provider for Grafana Cloud using Authorization Code flow with PKCE, wiring `/authorize`, `/oauth/token`, and `/userinfo` discovery endpoints, testing end-to-end login without sharing passwords, and decoding the signed `RS256` ID token (`iss`, `aud`, `sub`) on `jwt.io`.
+
+</details>
+
+<details>
+  <summary>💳 <strong><a href="https://github.com/dasare/iam-portfolio#oauth-delegated-access-to-a-real-api">IAM Implementation Portfolio: OAuth 2.0 Delegated API Access & JWT Claims</a></strong> – Coming Soon  
+  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/Protocol-OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/Tools-GitHub_API_%2F_JWT-blueviolet" /></summary>
+
+Delegated OAuth 2.0 API access and scope enforcement (GitHub API), custom JWT consent claims, MFA (`amr`), and federated identity chaining.
 
 </details>
 
