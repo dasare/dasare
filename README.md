@@ -76,10 +76,10 @@ Configured Auth0 as an OpenID Provider for Grafana Cloud using Authorization Cod
 </details>
 
 <details>
-  <summary>💳 <strong><a href="https://github.com/dasare/iam-portfolio#oauth-delegated-access-to-a-real-api">IAM Implementation Portfolio: OAuth 2.0 Delegated API Access & JWT Claims</a></strong> – Coming Soon  
-  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/Protocol-OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/Tools-GitHub_API_%2F_JWT-blueviolet" /></summary>
+  <summary>💳 <strong><a href="https://github.com/dasare/iam-portfolio#oauth-delegated-access-to-a-real-api">IAM Implementation Portfolio: OAuth 2.0 Delegated API Access (GitHub API)</a></strong> – Completed  
+  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/Protocol-OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/API-GitHub_REST-181717" /> <img src="https://img.shields.io/badge/Scope-read:user-blueviolet" /></summary>
 
-Delegated OAuth 2.0 API access and scope enforcement (GitHub API), custom JWT consent claims, MFA (`amr`), and federated identity chaining.
+Implemented an end-to-end OAuth 2.0 Authorization Code flow against the GitHub API: captured the `read:user` consent screen, exchanged the one-time code for a scoped access token, proved the scope boundary (profile read allowed, private repos blocked), and verified instant `401 Unauthorized` denial after revoking the app.
 
 </details>
 
