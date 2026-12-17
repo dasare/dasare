@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#132247"/>
+      <stop offset="100%" stop-color="#1C3566"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.5px; }
+      .sub { font: 400 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #CBD5E1; }
+      .pill-text { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #E0F2FE; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      .node { animation: pulse 3.2s ease-in-out infinite; }
+      .node2 { animation: pulse 4.1s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base rounded card -->
+  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtle right-side identity network mesh -->
+  <g stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <line x1="870" y1="48" x2="965" y2="95"/>
+    <line x1="965" y1="95" x2="1085" y2="62"/>
+    <line x1="965" y1="95" x2="1030" y2="165"/>
+    <line x1="1085" y1="62" x2="1145" y2="135"/>
+    <line x1="1030" y1="165" x2="1145" y2="135"/>
+    <line x1="870" y1="48" x2="830" y2="155"/>
+    <line x1="830" y1="155" x2="1030" y2="165"/>
+    <line x1="1030" y1="165" x2="940" y2="210"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="870" cy="48" r="5" class="node"/>
+    <circle cx="965" cy="95" r="7" fill="#60A5FA" class="node2"/>
+    <circle cx="1085" cy="62" r="5" class="node"/>
+    <circle cx="1030" cy="165" r="6" fill="#34D399" class="node2"/>
+    <circle cx="1145" cy="135" r="5" class="node"/>
+    <circle cx="830" cy="155" r="4" opacity="0.5"/>
+    <circle cx="940" cy="210" r="4" opacity="0.5"/>
+  </g>
+
+  <!-- Subtle shield emblem on far right -->
+  <g transform="translate(1042, 86)" opacity="0.16" fill="#38BDF8">
+    <path d="M36 0 L72 14 V42 C72 65 56 83 36 90 C16 83 0 65 0 42 V14 Z"/>
+  </g>
+
+  <!-- Main text -->
+  <text x="56" y="92" class="title">Daniel Asare</text>
+  <text x="56" y="130" class="sub">Enterprise SaaS Support Specialist  |  Identity &amp; Access Management (IAM)</text>
+
+  <!-- Protocol & stack pills -->
+  <g transform="translate(56, 158)">
+    <rect x="0" y="0" width="96" height="30" rx="15" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="48" y="20" text-anchor="middle" class="pill-text">SAML 2.0</text>
+
+    <rect x="108" y="0" width="112" height="30" rx="15" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="164" y="20" text-anchor="middle" class="pill-text">OIDC + PKCE</text>
+
+    <rect x="232" y="0" width="98" height="30" rx="15" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="281" y="20" text-anchor="middle" class="pill-text">OAuth 2.0</text>
+
+    <rect x="342" y="0" width="144" height="30" rx="15" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="414" y="20" text-anchor="middle" class="pill-text">Microsoft Entra ID</text>
+
+    <rect x="498" y="0" width="76" height="30" rx="15" fill="#1E3A5F" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="536" y="20" text-anchor="middle" class="pill-text">Auth0</text>
+
+    <rect x="586" y="0" width="118" height="30" rx="15" fill="#1E3A5F" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="645" y="20" text-anchor="middle" class="pill-text">midPoint IGA</text>
+  </g>
+</svg>

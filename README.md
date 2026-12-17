@@ -1,9 +1,9 @@
-# Daniel Asare
+![Daniel Asare IAM & SaaS Support Banner](assets/banner.svg)
 
-**Enterprise SaaS Support Specialist | Identity & Access Management (IAM) | Federation & Cloud Security**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Asare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielaasare/)
-[![IAM Portfolio](https://img.shields.io/badge/IAM_Portfolio-Live_Labs-1F4E79?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dasare/iam-portfolio)
+<p align="left">
+  <a href="https://www.linkedin.com/in/danielaasare/"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20Asare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/dasare/iam-portfolio"><img src="https://img.shields.io/badge/IAM_Portfolio-Live_Labs-1F4E79?style=for-the-badge&logo=github&logoColor=white" alt="IAM Portfolio"/></a>
+</p>
 
 ---
 
@@ -12,6 +12,25 @@
 I work in enterprise SaaS technical support across 150+ healthcare, university, and legal client accounts, troubleshooting live SAML 2.0 and OAuth 2.0 federation, AD FS to Microsoft Entra ID migrations, role-based access control, administrator lifecycle, and GDPR requests.
 
 This GitHub is where I document my hands-on lab work outside of day-to-day support. Every project here includes real configurations, redacted protocol traces, screenshots, and write-ups of what I built and why it works.
+
+---
+
+## Lab Architecture Overview
+
+```mermaid
+flowchart LR
+    subgraph CIAM["CIAM & Federation (4/4 Completed)"]
+        A["Auth0 IdP / OP"] -->|"SAML 2.0 (XML + X.509)"| B["Salesforce SP"]
+        A -->|"OIDC + PKCE (RS256 JWT)"| C["Grafana Cloud RP"]
+        A -->|"Post-Login Action (Custom Claims)"| D["JWT Governance"]
+        E["OAuth 2.0 App"] -->|"Scoped Access Token (read:user)"| F["GitHub REST API"]
+    end
+
+    subgraph IGA["IGA Lifecycle Stack (In Progress)"]
+        G["SimplifyHR (Source of Truth)"] -->|"Inbound Mapping + Correlation"| H["midPoint IGA (RBAC + Certification)"]
+        H -->|"Provisioning + DN Routing"| I["OpenLDAP Directory"]
+    end
+```
 
 ---
 
