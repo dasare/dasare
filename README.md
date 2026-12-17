@@ -1,111 +1,61 @@
-# 🧠 [Daniel Asare](https://www.linkedin.com/in/danielaasare/)'s IT & Cybersecurity Project Portfolio
+# Daniel Asare
+
+**Enterprise SaaS Support Specialist | Identity & Access Management (IAM) | Federation & Cloud Security**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Asare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielaasare/)
+[![IAM Portfolio](https://img.shields.io/badge/IAM_Portfolio-Live_Labs-1F4E79?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dasare/iam-portfolio)
 
 ---
 
-## 🔐 About These Projects
+## About These Projects
 
-I'm genuinely interested in cybersecurity and enjoy solving real-world challenges through hands-on work. Whether it's vulnerability management or tracking down threats, these projects have helped me build practical skills and explore different areas of the field. Feel free to take a look. Each one reflects my effort to strengthen security operations and processes.
+I work in enterprise SaaS technical support across 150+ healthcare, university, and legal client accounts, troubleshooting live SAML 2.0 and OAuth 2.0 federation, AD FS to Microsoft Entra ID migrations, role-based access control, administrator lifecycle, and GDPR requests.
 
----
-
-## 🧰 Tools & Technologies Used in Projects
-
-![Microsoft Defender for Endpoint](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-Kusto_Query_Language-blueviolet?style=for-the-badge)
-![Tenable](https://img.shields.io/badge/Tenable-Vulnerability_Scanning-0052CC?style=for-the-badge)
-![Azure](https://img.shields.io/badge/Azure-Cloud_Lab_Environment-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Auth0](https://img.shields.io/badge/Auth0-Identity_Provider-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![SAML 2.0](https://img.shields.io/badge/SAML_2.0-Enterprise_SSO-0052CC?style=for-the-badge)
-![OAuth 2.0 / OIDC](https://img.shields.io/badge/OAuth_2.0_%2F_OIDC-Federation-6B46C1?style=for-the-badge)
-![Salesforce](https://img.shields.io/badge/Salesforce-Service_Provider-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![midPoint](https://img.shields.io/badge/midPoint-IGA_Platform-1F4E79?style=for-the-badge)
-![OpenLDAP](https://img.shields.io/badge/OpenLDAP-Directory-2E75B6?style=for-the-badge)
-
-<br>
-
-### 🧱 Frameworks
-
-![DISA STIG](https://img.shields.io/badge/DISA_STIG-System_Hardening-red?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/RBAC-Access_Control-blue?style=for-the-badge)
-
+This GitHub is where I document my hands-on lab work outside of day-to-day support. Every project here includes real configurations, redacted protocol traces, screenshots, and write-ups of what I built and why it works.
 
 ---
 
-## ✅ Project Progress
+## Featured: IAM Implementation Portfolio
 
-<details>
-  <summary>🛡️ <strong><a href="https://github.com/dasare/VulnerabilityManagementProject">Vulnerability Management Program Implementation</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/Tool-Tenable-blue" /> <img src="https://img.shields.io/badge/Platform-Azure-blue" /></summary>
+All labs, redacted XML/JWT artifacts, Auth0 Action scripts, and full write-ups live in **[dasare/iam-portfolio](https://github.com/dasare/iam-portfolio)**.
 
-Simulates a complete vulnerability management program, from policy creation to remediation. Uses Tenable, Azure VMs, PowerShell, and Bash to identify and resolve vulnerabilities across multiple rounds.
-
-</details>
-
-<details>
-  <summary>🚨 <strong><a href="https://github.com/dasare/ThreatHuntingProject/blob/main">Threat Hunting Scenario (Tor Browser Usage)</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/Tool-Defender-blue" /> <img src="https://img.shields.io/badge/Query-KQL-blueviolet" /></summary>
-
-End-to-end threat hunt using Microsoft Defender for Endpoint and KQL to detect unauthorized TOR usage. Includes log analysis, process tracing, and documented response actions.
-
-</details>
-
-<details>
-  <summary>🛠️ <strong><a href="https://github.com/dasare/dasare/tree/main/STIGS">STIG Remediation Lab (DISA Hardening & Compliance)</a></strong> – In Progress  
-  <br><img src="https://img.shields.io/badge/Status-In%20Progress-orange" /> <img src="https://img.shields.io/badge/Automation-PowerShell-blue" /> <img src="https://img.shields.io/badge/Tool-Tenable-blue" /> <img src="https://img.shields.io/badge/Platform-Azure-blue" /> <img src="https://img.shields.io/badge/Framework-DISA_STIG-red" /></summary>
-
-This lab will simulate real-world DISA STIG compliance scenarios. Using Tenable scans with DISA/STIG templates on Azure-hosted VMs, the project focuses on identifying failed controls and applying remediations via PowerShell. Remediation efforts will be tracked using an experience log. The lab may also explore manually triggered vulnerabilities based on Tenable plugin IDs, followed by scripted hardening techniques. Ideal for building hands-on compliance and system hardening experience.
-
-</details>
-
-<details>
-  <summary>🔑 <strong><a href="https://github.com/dasare/iam-portfolio#saml-enterprise-sso">IAM Implementation Portfolio: SAML 2.0 Enterprise SSO (Auth0 + Salesforce)</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/SP-Salesforce-00A1E0" /> <img src="https://img.shields.io/badge/Protocol-SAML_2.0-blue" /> <img src="https://img.shields.io/badge/Tool-SAML--tracer-blueviolet" /></summary>
-
-Full SP-initiated SAML 2.0 federation between Auth0 (IdP) and Salesforce Developer Edition (SP). Covers IdP Metadata XML & X.509 certificate exchange, HTTP POST ACS callback configuration, immutable `user_id` -> `<saml:NameID>` -> `Federation ID` mapping, and annotated `AuthnRequest` / `SAMLResponse` inspection in SAML-tracer. View full write-up, screenshots, and redacted XML artifact in the <a href="https://github.com/dasare/iam-portfolio">IAM Implementation Portfolio</a>.
-
-</details>
-
-<details>
-  <summary>🪪 <strong><a href="https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application">IAM Implementation Portfolio: OIDC Single Sign-On (Auth0 + Grafana Cloud)</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0-EB5424" /> <img src="https://img.shields.io/badge/App-Grafana_Cloud-F46800" /> <img src="https://img.shields.io/badge/Protocol-OIDC_%2B_PKCE-blue" /> <img src="https://img.shields.io/badge/Token-JWT_(RS256)-blueviolet" /></summary>
-
-Configured Auth0 as an OpenID Provider for Grafana Cloud using Authorization Code flow with PKCE, wiring `/authorize`, `/oauth/token`, and `/userinfo` discovery endpoints, testing end-to-end login without sharing passwords, and decoding the signed `RS256` ID token (`iss`, `aud`, `sub`) on `jwt.io`.
-
-</details>
-
-<details>
-  <summary>💳 <strong><a href="https://github.com/dasare/iam-portfolio#oauth-delegated-access-to-a-real-api">IAM Implementation Portfolio: OAuth 2.0 Delegated API Access (GitHub API)</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/Protocol-OAuth_2.0-blue" /> <img src="https://img.shields.io/badge/API-GitHub_REST-181717" /> <img src="https://img.shields.io/badge/Scope-read:user-blueviolet" /></summary>
-
-Implemented an end-to-end OAuth 2.0 Authorization Code flow against the GitHub API: captured the `read:user` consent screen, exchanged the one-time code for a scoped access token, proved the scope boundary (profile read allowed, private repos blocked), and verified instant `401 Unauthorized` denial after revoking the app.
-
-</details>
-
-<details>
-  <summary>🛡️ <strong><a href="https://github.com/dasare/iam-portfolio#consent-custom-claims-and-the-jwt">IAM Implementation Portfolio: Consent, Custom Claims &amp; JWT Governance (Auth0 Actions)</a></strong> – Completed  
-  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0_Actions-EB5424" /> <img src="https://img.shields.io/badge/Protocol-OIDC_Custom_Claims-blue" /> <img src="https://img.shields.io/badge/Governance-GDPR_Data_Minimization-blueviolet" /></summary>
-
-Separated user-editable `user_metadata` from admin-only `app_metadata` in Auth0, wrote a Post-Login Action to inject namespaced custom claims (`role`, `terms_accepted`, `terms_version`) into signed `RS256` OIDC ID tokens, and verified that GDPR audit fields (`consent_audit_id`, `marketing_consent`) stayed out of the JWT. View the Action script and annotated token in the <a href="https://github.com/dasare/iam-portfolio">IAM Implementation Portfolio</a>.
-
-</details>
-
-<details>
-  <summary>🏢 <strong><a href="https://github.com/dasare/iam-portfolio#hr-driven-identity-onboarding-joiner">IAM Implementation Portfolio: IGA Lifecycle, RBAC & Access Certification</a></strong> – Coming Soon  
-  <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IGA-midPoint-1F4E79" /> <img src="https://img.shields.io/badge/Directory-OpenLDAP-2E75B6" /> <img src="https://img.shields.io/badge/Platform-Docker-2496ED" /></summary>
-
-End-to-end Identity Governance & Administration (IGA) implementation connecting SimplifyHR -> midPoint -> OpenLDAP for automated Joiner/Mover/Leaver provisioning, department-driven RBAC, access request workflows, access certification campaigns, and non-human identity (NHI) ownership.
-
-</details>
+| Lab | Stack & Protocols | What I Built | Status |
+| :--- | :--- | :--- | :--- |
+| **[SAML 2.0: Enterprise SSO](https://github.com/dasare/iam-portfolio#saml-20-enterprise-sso)** | Auth0 (IdP), Salesforce (SP), SAML-tracer | IdP metadata XML & X.509 cert exchange, HTTP POST ACS callback, immutable `user_id` -> `NameID` -> `Federation ID` mapping, live assertion trace | ✅ Completed |
+| **[OIDC: Single Sign-On](https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application)** | Auth0 (OP), Grafana Cloud (RP), PKCE, JWT | Authorization Code + PKCE flow, OIDC discovery endpoints, decoded `RS256` ID token claims (`iss`, `aud`, `sub`) | ✅ Completed |
+| **[OAuth 2.0: Delegated API Access](https://github.com/dasare/iam-portfolio#oauth-20-delegated-access-to-a-real-api)** | GitHub REST API, OAuth 2.0 | `read:user` consent flow, scoped token proof (profile read allowed, private repos blocked), instant `401` denial on revocation | ✅ Completed |
+| **[Consent, Custom Claims & JWT Governance](https://github.com/dasare/iam-portfolio#consent-custom-claims-and-the-jwt)** | Auth0 Actions, `app_metadata`, OIDC | Post-Login Action injecting namespaced claims (`role`, `terms_accepted`, `terms_version`) while keeping GDPR audit data out of the JWT | ✅ Completed |
+| **[IGA Lifecycle, RBAC & Access Certification](https://github.com/dasare/iam-portfolio#identity-governance-iga-roadmap)** | midPoint, SimplifyHR, OpenLDAP, Docker | HR-driven Joiner/Mover/Leaver provisioning, department-driven RBAC, approval workflows, access certification campaigns | 🚧 In Progress |
 
 ---
 
-## 📡 Connect With Me
+## Security Operations & Hardening Labs
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/danielaasare/">
-    <img src="https://img.shields.io/badge/LinkedIn-Daniel%20Asare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</p>
+| Project | Tools | Summary | Status |
+| :--- | :--- | :--- | :--- |
+| **[Vulnerability Management Program](https://github.com/dasare/VulnerabilityManagementProject)** | Tenable, Azure VMs, PowerShell, Bash | End-to-end lab covering scanning, baseline policy, scripted remediation across multiple rounds, and verification. | ✅ Completed |
+| **[Threat Hunting: Tor Browser Usage](https://github.com/dasare/ThreatHuntingProject/blob/main)** | Microsoft Defender for Endpoint, KQL | Threat hunt detecting unauthorized Tor usage with KQL log analysis, process tracing, and documented response actions. | ✅ Completed |
+| **[DISA STIG Remediation Lab](https://github.com/dasare/dasare/tree/main/STIGS)** | Tenable, PowerShell, Azure VMs, DISA STIG | Identifying failed STIG compliance controls and automating system hardening remediations in PowerShell. | 🚧 In Progress |
 
+---
+
+## Tech Stack
+
+**IAM & Federation**  
+![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white)
+![SAML 2.0](https://img.shields.io/badge/SAML_2.0-0052CC?style=flat-square)
+![OIDC](https://img.shields.io/badge/OIDC_%2F_JWT-6B46C1?style=flat-square)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-2B6CB0?style=flat-square)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-1F4E79?style=flat-square)
+![midPoint](https://img.shields.io/badge/midPoint_IGA-2C5282?style=flat-square)
+![OpenLDAP](https://img.shields.io/badge/OpenLDAP-2E75B6?style=flat-square)
+
+**Security, Cloud & Automation**  
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Defender](https://img.shields.io/badge/Microsoft_Defender-0078D4?style=flat-square)
+![KQL](https://img.shields.io/badge/KQL-6B46C1?style=flat-square)
+![Tenable](https://img.shields.io/badge/Tenable-0052CC?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
