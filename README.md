@@ -84,6 +84,14 @@ Implemented an end-to-end OAuth 2.0 Authorization Code flow against the GitHub A
 </details>
 
 <details>
+  <summary>🛡️ <strong><a href="https://github.com/dasare/iam-portfolio#consent-custom-claims-and-the-jwt">IAM Implementation Portfolio: Consent, Custom Claims &amp; JWT Governance (Auth0 Actions)</a></strong> – Completed  
+  <br><img src="https://img.shields.io/badge/Status-Completed-brightgreen" /> <img src="https://img.shields.io/badge/IdP-Auth0_Actions-EB5424" /> <img src="https://img.shields.io/badge/Protocol-OIDC_Custom_Claims-blue" /> <img src="https://img.shields.io/badge/Governance-GDPR_Data_Minimization-blueviolet" /></summary>
+
+Separated user-editable `user_metadata` from admin-only `app_metadata` in Auth0, wrote a Post-Login Action to inject namespaced custom claims (`role`, `terms_accepted`, `terms_version`) into signed `RS256` OIDC ID tokens, and verified that GDPR audit fields (`consent_audit_id`, `marketing_consent`) stayed out of the JWT. View the Action script and annotated token in the <a href="https://github.com/dasare/iam-portfolio">IAM Implementation Portfolio</a>.
+
+</details>
+
+<details>
   <summary>🏢 <strong><a href="https://github.com/dasare/iam-portfolio#hr-driven-identity-onboarding-joiner">IAM Implementation Portfolio: IGA Lifecycle, RBAC & Access Certification</a></strong> – Coming Soon  
   <br><img src="https://img.shields.io/badge/Status-Coming%20Soon-yellow" /> <img src="https://img.shields.io/badge/IGA-midPoint-1F4E79" /> <img src="https://img.shields.io/badge/Directory-OpenLDAP-2E75B6" /> <img src="https://img.shields.io/badge/Platform-Docker-2496ED" /></summary>
 
