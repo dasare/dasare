@@ -26,7 +26,7 @@ flowchart LR
         E["OAuth 2.0 App"] -->|"Scoped Access Token (read:user)"| F["GitHub REST API"]
     end
 
-    subgraph IGA["IGA Lifecycle Stack (In Progress)"]
+    subgraph IGA["IGA Lifecycle Stack (1/7 Completed)"]
         G["SimplifyHR (Source of Truth)"] -->|"Inbound Mapping + Correlation"| H["midPoint IGA (RBAC + Certification)"]
         H -->|"Provisioning + DN Routing"| I["OpenLDAP Directory"]
     end
@@ -44,7 +44,8 @@ All labs, redacted XML/JWT artifacts, Auth0 Action scripts, and full write-ups l
 | **[OIDC: Single Sign-On](https://github.com/dasare/iam-portfolio#oidc-single-sign-on-to-a-real-application)** | Auth0 (OP), Grafana Cloud (RP), PKCE, JWT | Authorization Code + PKCE flow, OIDC discovery endpoints, decoded `RS256` ID token claims (`iss`, `aud`, `sub`) | ✅ Completed |
 | **[OAuth 2.0: Delegated API Access](https://github.com/dasare/iam-portfolio#oauth-20-delegated-access-to-a-real-api)** | GitHub REST API, OAuth 2.0 | `read:user` consent flow, scoped token proof (profile read allowed, private repos blocked), instant `401` denial on revocation | ✅ Completed |
 | **[Consent, Custom Claims & JWT Governance](https://github.com/dasare/iam-portfolio#consent-custom-claims-and-the-jwt)** | Auth0 Actions, `app_metadata`, OIDC | Post-Login Action injecting namespaced claims (`role`, `terms_accepted`, `terms_version`) while keeping GDPR audit data out of the JWT | ✅ Completed |
-| **[IGA Lifecycle, RBAC & Access Certification](https://github.com/dasare/iam-portfolio#identity-governance-iga-roadmap)** | midPoint, SimplifyHR, OpenLDAP, Docker | HR-driven Joiner/Mover/Leaver provisioning, department-driven RBAC, approval workflows, access certification campaigns | 🚧 In Progress |
+| **[HR-Driven Identity Onboarding (Joiner)](https://github.com/dasare/iam-portfolio#hr-driven-identity-onboarding-joiner)** | midPoint, SimplifyHR, Groovy, Docker | CSV HR connector, inbound Groovy username/email normalization (`basic.norm`), `employeeNumber` correlation, sync reactions, automated import + audit trail | ✅ Completed |
+| **[IGA Provisioning, RBAC & Certification](https://github.com/dasare/iam-portfolio#identity-governance-iga-roadmap)** | midPoint, OpenLDAP, Docker | OpenLDAP directory provisioning, Joiner/Mover/Leaver lifecycle, department RBAC, approval workflows, access certification campaigns | 🚧 In Progress |
 
 ---
 
